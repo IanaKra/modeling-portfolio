@@ -1,0 +1,8 @@
+{
+  "skip_rule": 2,
+  "writein_mode": "keep",
+  "tie_order": [],
+  "rank_overrides": {
+    "Alaska_20220816_USHouse_Special.csv": [9, 10, 11, 12]
+  }
+}

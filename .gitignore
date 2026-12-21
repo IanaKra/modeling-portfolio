@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+*.exe
+*.o
+*.out
+build/
+beta_comparison.png
+single_example.png
+dataverse_files/
+results/
+results_summary.tsv
+all_results.json
+auto_results.tex
+figure_*.tex
